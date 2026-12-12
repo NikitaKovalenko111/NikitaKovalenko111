@@ -2,13 +2,11 @@
 
 Hi, my name is Nikita, I'm from Russia and I am a fullstack web developer. I've been coding for about six years. I started from C++, then learnt C# and now I'm a web developer. Sometimes I dropped coding for months on my way but now I'm here.
 
-My projects you can see in the repositories so I won't mention them here. Every project has a detailed README file so you can read it.
-
-You can also visit my website: https://nikitakovalenko111.github.io/NikitaKovalenko111/
+My projects you can see in the repositories so I won't mention them here. Almost every project has a detailed README file so you can read it.
 
 # What technologies do I know?
 
-I'm still learning but I know a big stack of technologies now, such as:
+I'm still learning but I know some stack of technologies, such as:
 
 ### Frontend
 
@@ -21,6 +19,12 @@ I'm still learning but I know a big stack of technologies now, such as:
 ![Redux](./img/redux-logo.png)
 
 ### Backend
+
+Current stack:
+
+
+
+Deprecated:
 
 ![Node](./img/node-logo.png)
 <img src="./img/express-logo.png" alt="Express" width="32px" />
