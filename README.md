@@ -2,6 +2,10 @@
 
 Hi, my name is Nikita, I'm from Russia and I am a fullstack web developer. I've been coding for about six years. I started from C++, then learnt C# and now I'm a web developer. Sometimes I dropped coding for months on my way but now I'm here.
 
+Now I study in Ufa city (Russia) in UUST, trying to learn new stuff and take part in any competitions related to programming, but I already have some experience. I participated in many hackatons with my team and we won some of them (you can find it in my repos) and I have some experience in sport programming events like ICPC.
+
+Mostly I prefer backend and server coding instead of frontend, but I'm ready to make this too if it needs...
+
 My projects you can see in the repositories so I won't mention them here. Almost every project has a detailed README file so you can read it.
 
 # What technologies do I know?
