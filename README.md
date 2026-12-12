@@ -22,11 +22,17 @@ I'm still learning but I know some stack of technologies, such as:
 
 Worked with:
 
-
+![Golang](./img/go-logo.png)
+![Kafka](./img/kafka-logo.png)
+![PostgreSQL](./img/postgresql-logo.png)
+![RabbitMQ](./img/rabbitmq-logo.png)
+![Docker](./img/docker-logo.png)
 
 Worked less time but still:
 
-
+![Grafana](./img/grafana-logo.png)
+![Loki](./img/loki-logo.png)
+![Elasticsearch](./img/elasticsearch-logo.png)
 
 Deprecated:
 
@@ -35,4 +41,9 @@ Deprecated:
 <img src="./img/nest-logo.png" alt="NestJS" width="32px" />
 <img src="./img/mongodb-logo.png" alt="MongoDB" width="14px" />
 
-And less important such as **axios**, **formik**, **react-router-dom**, **redux-thunk**, **redux-saga** in **frontend** and **bcrypt**, **jsonwebtoken** in backend...
+### Other interests
+
+![C++](./img/cpp-logo.png)
+![Python](./img/python-logo.png)
+
+
