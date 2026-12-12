@@ -20,7 +20,11 @@ I'm still learning but I know some stack of technologies, such as:
 
 ### Backend
 
-Current stack:
+Worked with:
+
+
+
+Worked less time but still:
 
 
 
